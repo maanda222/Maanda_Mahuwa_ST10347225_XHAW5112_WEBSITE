@@ -1,0 +1,62 @@
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\appsettings.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.staticwebassets.runtime.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.exe
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.deps.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.runtimeconfig.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.dll
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.pdb
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.csproj.AssemblyReference.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.AssemblyInfoInputs.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.AssemblyInfo.cs
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.csproj.CoreCompileInputs.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.RazorAssemblyInfo.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.RazorAssemblyInfo.cs
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.CapCraft.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.build.CapCraft.props
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.CapCraft.props
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.CapCraft.props
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\bundle\CapCraft.styles.css
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\projectbundle\CapCraft.bundle.scp.css
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.dll
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\refint\CapCraft.dll
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.pdb
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.genruntimeconfig.cache
+C:\Users\nogan\OneDrive\Pictures\XHAW5112 st10377354 Maphutha Nkgopjane\XHAW5112\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\ref\CapCraft.dll
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\appsettings.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.staticwebassets.runtime.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.exe
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.deps.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.runtimeconfig.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.dll
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\bin\Debug\net7.0\CapCraft.pdb
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.csproj.AssemblyReference.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.AssemblyInfoInputs.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.AssemblyInfo.cs
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.csproj.CoreCompileInputs.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.RazorAssemblyInfo.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.RazorAssemblyInfo.cs
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.CapCraft.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.build.CapCraft.props
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.CapCraft.props
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.CapCraft.props
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\bundle\CapCraft.styles.css
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\scopedcss\projectbundle\CapCraft.bundle.scp.css
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.dll
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\refint\CapCraft.dll
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.pdb
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\CapCraft.genruntimeconfig.cache
+C:\Users\nogan\OneDrive\Desktop\XHAW5112 WEBSITE\CapCraft\CapCraft\obj\Debug\net7.0\ref\CapCraft.dll
